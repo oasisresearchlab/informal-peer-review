@@ -63,10 +63,10 @@ Portions of this repository's **data curation** were performed with AI assistanc
 
 ## Citation and archived copy
 
-Archived copy with a DOI: Patel, J., & Chan, J. (2026). *Informal Peer Review - Dataset and Codebook* (Version 1). figshare. [https://doi.org/10.6084/m9.figshare.33187710.v1](https://doi.org/10.6084/m9.figshare.33187710.v1) (record page: [figshare](https://figshare.com/articles/dataset/Informal_Peer_Review_-_Dataset_and_Codebook/33187710/1)). The figshare record is a fixed snapshot; this GitHub repository continues to be edited. Fixed GitHub versions are marked as releases (see [Releases](https://github.com/oasisresearchlab/informal-peer-review/releases); the current release is `v3`).
+Archived copy with a DOI: Patel, J., & Chan, J. (2026). *Informal Peer Review - Dataset and Codebook* (Version 1). figshare. [https://doi.org/10.6084/m9.figshare.33187710.v1](https://doi.org/10.6084/m9.figshare.33187710.v1) (record page: [figshare](https://figshare.com/articles/dataset/Informal_Peer_Review_-_Dataset_and_Codebook/33187710/1)). The figshare record is a fixed snapshot; this GitHub repository continues to be edited. Fixed GitHub versions are marked as releases (see [Releases](https://github.com/oasisresearchlab/informal-peer-review/releases); the current release is `v1`, matching figshare version 1).
 
 See [CITATION.cff](CITATION.cff) — cite the dataset and the preprint (Patel & Chan, 2026, *You can just review things: A digital ethnography of informal peer review*).
 
 ## License
 
-Released under [CC0 1.0 Universal](LICENSE) (public domain dedication).
+Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE), the same licence as the archived figshare copy. Earlier commits were released under CC0 1.0.
