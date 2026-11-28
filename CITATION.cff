@@ -11,9 +11,15 @@ authors:
     given-names: Joel
     orcid: "https://orcid.org/0000-0003-3000-4160"
     affiliation: "University of Maryland, College Park"
+doi: 10.6084/m9.figshare.33187710.v1
+version: "3"
 repository-code: "https://github.com/oasisresearchlab/informal-peer-review"
 license: CC0-1.0
 date-released: "2026-07-05"
+identifiers:
+  - type: doi
+    value: 10.6084/m9.figshare.33187710.v1
+    description: "Archived copy on figshare (version 1)"
 keywords:
   - peer review
   - informal peer review

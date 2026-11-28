@@ -61,7 +61,9 @@ Portions of this repository's **data curation** were performed with AI assistanc
 - `.obsidian/` holds vault configuration (themes, hotkeys, templates, settings). Installed **plugins are intentionally excluded** via `.gitignore` (`.obsidian/plugins/`) — they are large binaries and not part of the research data.
 - Content is plain Markdown; no build step.
 
-## Citation
+## Citation and archived copy
+
+Archived copy with a DOI: Patel, J., & Chan, J. (2026). *Informal Peer Review - Dataset and Codebook* (Version 1). figshare. [https://doi.org/10.6084/m9.figshare.33187710.v1](https://doi.org/10.6084/m9.figshare.33187710.v1) (record page: [figshare](https://figshare.com/articles/dataset/Informal_Peer_Review_-_Dataset_and_Codebook/33187710/1)). The figshare record is a fixed snapshot; this GitHub repository continues to be edited. Fixed GitHub versions are marked as releases (see [Releases](https://github.com/oasisresearchlab/informal-peer-review/releases); the current release is `v3`).
 
 See [CITATION.cff](CITATION.cff) — cite the dataset and the preprint (Patel & Chan, 2026, *You can just review things: A digital ethnography of informal peer review*).
 
